@@ -1,0 +1,25 @@
+[project]
+name = "fastapi-caching-example"
+version = "0.1.0"
+description = "FastAPI application with caching examples"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.112.1",
+    "uvicorn>=0.30.6",
+    "diskcache>=5.6.3",
+    "pydantic>=2.8.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=9.0.0",
+]
